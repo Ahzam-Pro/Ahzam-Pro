@@ -1,19 +1,38 @@
-# Hi, I'm Ahzam Ansari 👋
+# 👋 Hey, I'm Ahzam Ansari
 
-Exploring web development and learning
-through projects and experiments.
+### `Web Developer in Progress`
 
-## About Me
-- Learning HTML, CSS and JavaScript.
-- Practising web development.
-- Building small projects and games.
+> Exploring the web. Experimenting with code. Learning through every project.
 
-## Technologies
-HTML | CSS | JavaScript
+---
 
-## My Projects
-- Snake Game
-- JavaScript Practice
+### 🖥️ About Me
 
-## Connect With Me
-GitHub: Ahzam-Pro
+- 🌐 Learning web development.
+- 🎨 Exploring HTML and CSS.
+- ⚡ Practising JavaScript.
+- 🐍 Experimenting with Python.
+- 🛠️ Building projects and learning by doing.
+
+### ⚙️ Technologies & Tools
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+### 🚀 Featured Projects
+
+- 🐍 **Snake Game** — A JavaScript game project.
+- 💻 **JavaScript Practice** — My coding exercises and experiments.
+
+### 📌 Current Focus
+
+Learning, experimenting, and improving my web development skills.
+
+---
+
+<p align="center">
+  <b>CODE • LEARN • BUILD • REPEAT</b>
+</p>
