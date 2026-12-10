@@ -11,7 +11,6 @@
 - 🌐 Learning web development.
 - 🎨 Exploring HTML and CSS.
 - ⚡ Practising JavaScript.
-- 🐍 Experimenting with Python.
 - 🛠️ Building projects and learning by doing.
 
 ### ⚙️ Technologies & Tools
