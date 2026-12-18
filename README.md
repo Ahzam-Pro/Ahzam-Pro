@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Ahzam Ansari
+# 👋 Hey, I'm Ahzam
 
 ### `Web Developer in Progress`
 
