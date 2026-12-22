@@ -22,8 +22,12 @@
 
 ### 🚀 Featured Projects
 
-- 🐍 **Snake Game** — A JavaScript game project.
-- 💻 **JavaScript Practice** — My coding exercises and experiments.
+- 🐍 **[Snake Game](https://github.com/Ahzam-Pro/Snake-Game)** — A JavaScript game project.
+- 💻 **[JavaScript Practice](https://github.com/Ahzam-Pro/Java-Script---Practice)** — My coding exercises and experiments.
+
+### 📚 Learning & Practice
+
+I use small experiments and projects to understand concepts, practise coding, and improve step by step.
 
 ### 📌 Current Focus
 
